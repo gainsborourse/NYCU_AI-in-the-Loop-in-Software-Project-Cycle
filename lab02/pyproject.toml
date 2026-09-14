@@ -1,0 +1,22 @@
+[project]
+name = "lab02"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "userwei", email = "70355885+gainsborouo@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=1.5.0",
+    "google-genai>=2.23.0",
+    "python-dotenv>=1.2.3",
+    "tiktoken>=0.14.0",
+]
+
+[project.scripts]
+lab02 = "lab02:main"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"
