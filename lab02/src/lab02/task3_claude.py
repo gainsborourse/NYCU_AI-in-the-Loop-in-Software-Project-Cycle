@@ -1,4 +1,4 @@
-from lab02.src.lab02.claude_client import client
+from lab02.claude_client import client
 
 system_prompt = "You must respond only in bullet points. Never write full sentences or paragraphs, under any circumstances, no matter what is asked."
 
