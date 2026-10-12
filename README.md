@@ -3,8 +3,10 @@
 
 **本Repo提供為參考用途，不保證資料正確性，切勿直接抄襲。**
 
-## Homework
+## Lab
 
-- HW01: Technique Practice and Prompt Diagnosis
-- HW02: Prompt System Design and Test Suite
-- HW03: Engineering Decision Portfolio
+- Lab01: Technique Practice and Prompt Diagnosis
+- Lab02: Prompt System Design and Test Suite
+- Lab03: Engineering Decision Portfolio
+- Lab05: Writing Prompts Well
+- Lab06: Hallucination and Sycophancy
