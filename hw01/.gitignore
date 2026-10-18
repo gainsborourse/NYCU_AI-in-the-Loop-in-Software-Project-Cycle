@@ -1,0 +1,10 @@
+# Course-provided materials (keep local, don't redistribute)
+*.zip
+materials/
+work/check_my_work.py
+work/utils.py
+work/CONVENTIONS.md
+
+# Raw run transcripts and checker evidence (already embedded in the submission)
+runs/
+evidence/
