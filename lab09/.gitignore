@@ -1,0 +1,16 @@
+# Course-provided materials (keep local, don't redistribute)
+*.zip
+materials/
+
+# Secrets and local environment
+.env
+.venv/
+
+# Raw run logs, helper scripts and intermediate files (results are in the submission PDF)
+runs/
+run.sh
+work/*
+!work/week9_lab_starter.py
+
+# LaTeX source and build files
+latex/
