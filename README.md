@@ -10,3 +10,6 @@
 - Lab03: Engineering Decision Portfolio
 - Lab05: Writing Prompts Well
 - Lab06: Hallucination and Sycophancy
+- Lab07: Diagnose and Fix a Three-Tool Agent
+- Lab09: Measure and Improve a RAG Pipeline
+- Lab10: Build and Run a Prompt Test Suite
