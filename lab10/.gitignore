@@ -1,0 +1,19 @@
+# Course-provided materials (keep local, don't redistribute)
+*.zip
+materials/
+
+# Secrets and local environment
+.env
+node_modules/
+
+# Raw run logs, helper scripts and intermediate files (results are in the submission PDF)
+runs/
+run.sh
+work/*
+!work/tests.yaml
+!work/prompts/
+work/prompts/*
+!work/prompts/triage_mine.txt
+
+# LaTeX source and build files
+latex/
