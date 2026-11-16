@@ -13,7 +13,7 @@
 - Lab07: Diagnose and Fix a Three-Tool Agent
 - Lab09: Measure and Improve a RAG Pipeline
 - Lab10: Build and Run a Prompt Test Suite
-- Lab11:
+- Lab11: Debug an AI-Generated Codebase
 - Lab12:
 - Lab13:
 
