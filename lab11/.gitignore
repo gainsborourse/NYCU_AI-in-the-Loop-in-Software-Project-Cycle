@@ -1,0 +1,18 @@
+# Course-provided materials (keep local, don't redistribute)
+*.zip
+materials/
+
+# Secrets and local environment
+.env
+
+# Raw run logs, helper scripts and intermediate files (results are in the submission PDF)
+runs/
+run.sh
+work/*
+!work/teamboard_chat/
+
+# Claude Code copy has its own git repo (Part 2 and Part 3)
+work/teamboard_cc/
+
+# LaTeX source and build files
+latex/
