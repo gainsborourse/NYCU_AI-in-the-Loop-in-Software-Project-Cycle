@@ -18,7 +18,7 @@ def due_within(tasks, today, days):
         if task["done"]:
             continue
         delta = (parse_due(task["due"]) - today).days
-        if 0 <= delta < days:
+        if 0 <= delta <= days:
             result.append(task)
     return result
 
@@ -28,7 +28,7 @@ def find_duplicate_titles(tasks):
 
     Each duplicated title is returned once, in lower case, in the order it first repeats.
     """
-    seen = []
+    seen = set()
     duplicates = []
     for task in tasks:
         title = task["title"].strip().lower()
@@ -36,5 +36,5 @@ def find_duplicate_titles(tasks):
             if title not in duplicates:
                 duplicates.append(title)
         else:
-            seen.append(title)
+            seen.add(title)
     return duplicates

@@ -42,5 +42,5 @@ def all_tasks(conn):
 
 def find_by_assignee(conn, name):
     """Return all tasks assigned to `name`, soonest due date first."""
-    query = f"SELECT * FROM tasks WHERE assignee = '{name}' ORDER BY due, id"
-    return [dict(r) for r in conn.execute(query)]
+    query = "SELECT * FROM tasks WHERE assignee = ? ORDER BY due, id"
+    return [dict(r) for r in conn.execute(query, (name,))]

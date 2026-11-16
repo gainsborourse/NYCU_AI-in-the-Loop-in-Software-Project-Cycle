@@ -30,6 +30,15 @@ class StorageTests(unittest.TestCase):
         mine = db.find_by_assignee(conn, "ann lee")
         self.assertEqual([t["title"] for t in mine], ["Write report", "Prepare demo"])
 
+    def test_find_by_assignee_treats_name_as_plain_text(self):
+        conn = make_db()
+        # A normal lookup still works (this passes before and after the fix).
+        normal = db.find_by_assignee(conn, "ann lee")
+        self.assertEqual([t["title"] for t in normal], ["Write report", "Prepare demo"])
+        # A name containing SQL must match nobody, not change the query.
+        injected = db.find_by_assignee(conn, "x' OR '1'='1")
+        self.assertEqual([t["title"] for t in injected], [])
+
 
 class DueDateTests(unittest.TestCase):
     TODAY = date(2026, 11, 18)

@@ -10,16 +10,16 @@ def workload_summary(tasks):
     for task in tasks:
         if task["done"]:
             continue
-        name = task["assignee"].strip().title()
+        name = "Unassigned" if task["assignee"] is None else task["assignee"].strip().title()
         counts[name] = counts.get(name, 0) + 1
     return counts
 
 
 def timed_report(tasks):
     """Return the workload report followed by a line saying how long it took to build."""
-    start = time.clock()
+    start = time.perf_counter()
     summary = workload_summary(tasks)
-    elapsed = time.clock() - start
+    elapsed = time.perf_counter() - start
     lines = [f"{name}: {count} open" for name, count in sorted(summary.items())]
     lines.append(f"(report built in {elapsed * 1000:.2f} ms)")
     return "\n".join(lines)
