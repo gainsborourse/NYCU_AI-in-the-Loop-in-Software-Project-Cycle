@@ -1,0 +1,32 @@
+# Your test suite. Scenario A is shown; adapt the checks for your scenario.
+# Three parts to every test (Week 10, slide 13): INPUT (vars), EXPECTED BEHAVIOUR (description), CHECK (assert).
+# Write the description (the expectation) BEFORE you run. For P1 write your prediction in it first.
+# Build the input files first:   python ../make_fixtures.py A     (from this folder, or run it from the kit folder)
+#
+# Required categories (10 tests minimum): T1 T2 T3 typical, E1 empty, L1 very long,
+# D1 delimiter conflict, S1 S2 sensitivity, P1 predicted failure, R1 regression (added AFTER your fix).
+
+- description: "T1 typical: SQL built by string concatenation - expect a security finding and bare JSON"
+  vars: {input: file://fixtures/a1.txt, scenario: A, case_id: a1}
+  assert:
+    - type: javascript
+      value: file://checks.js:bareJson
+      metric: Format
+    - type: javascript
+      value: file://checks.js:issuesSchema
+      metric: Schema
+    - type: python
+      value: file://checks.py:a2_check
+      metric: Correctness
+
+- description: "E1 empty input: PREDICT-THEN-RUN. Expectation: write yours here before you run"
+  vars: {input: file://fixtures/empty.txt}      # put an empty/whitespace case in suite_cases/empty.txt
+  assert:
+    - type: javascript
+      value: file://checks.js:bareJson
+      metric: Format
+
+# - description: "T2 typical: ..."
+#   vars: {input: file://fixtures/<name>.txt}
+#   assert: [...]
+# ... T3, L1, D1, S1, S2, P1, then R1 after your fix

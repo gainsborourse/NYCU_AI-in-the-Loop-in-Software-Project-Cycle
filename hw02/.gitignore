@@ -1,0 +1,25 @@
+# Course-provided materials (keep local, don't redistribute)
+*.zip
+materials/
+A2_Report_template.md
+
+# Secrets and local environment
+.env
+.venv/
+node_modules/
+
+# Helper scripts and environment files
+run.sh
+pyproject.toml
+uv.lock
+
+# Kit files I don't edit, caches and PromptFoo build output
+work/*
+!work/prompt_system.py
+!work/test_prompt_system.py
+!work/notes/
+!work/promptfoo/
+work/promptfoo/*
+!work/promptfoo/tests.yaml
+!work/promptfoo/checks.js
+!work/promptfoo/suite_cases/
