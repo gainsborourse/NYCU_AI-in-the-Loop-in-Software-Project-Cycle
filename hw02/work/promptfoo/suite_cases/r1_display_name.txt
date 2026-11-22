@@ -1,0 +1,11 @@
+def display_name(first, last):
+    """Return the name to show for a user.
+
+    Args:
+        first (str): The user's given name.
+        last (str | None): The family name, or None if the user has none.
+
+    Returns:
+        str: "first last", or just "first" when last is None.
+    """
+    return f"{first} {last}".strip()

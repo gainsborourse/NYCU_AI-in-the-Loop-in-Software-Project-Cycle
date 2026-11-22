@@ -1,0 +1,16 @@
+def truncate(text, max_len):
+    """Shorten text to at most max_len characters.
+
+    If the text is longer than max_len, it is cut and ends with "…" so the
+    result is exactly max_len characters long.
+
+    Args:
+        text (str): The text to shorten.
+        max_len (int): The longest allowed result, 0 or more.
+
+    Returns:
+        str: The shortened text; an empty string when max_len is 0.
+    """
+    if len(text) <= max_len:
+        return text
+    return text[:max_len - 1] + "…"

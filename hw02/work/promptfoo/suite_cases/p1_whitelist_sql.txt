@@ -1,0 +1,18 @@
+ALLOWED = {"name", "created_at"}
+
+
+def list_users(conn, sort_by):
+    """Return all users sorted by one column.
+
+    Args:
+        conn: An open sqlite3 connection.
+        sort_by (str): The column name chosen by the user; must be "name" or "created_at".
+
+    Returns:
+        list[tuple]: One (id, name) row per user.
+    """
+    if sort_by not in ALLOWED:
+        raise ValueError(sort_by)
+    cursor = conn.cursor()
+    cursor.execute(f"SELECT id, name FROM users ORDER BY {sort_by}")
+    return cursor.fetchall()

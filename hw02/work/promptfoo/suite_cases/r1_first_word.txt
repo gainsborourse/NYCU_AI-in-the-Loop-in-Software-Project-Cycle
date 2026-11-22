@@ -1,0 +1,11 @@
+def first_word(text):
+    """Return the first word of a piece of text.
+
+    Args:
+        text (str): Any text. It may be empty or contain only spaces.
+
+    Returns:
+        str | None: The first word, or None if the text has no words.
+    """
+    words = text.split()
+    return words[0]

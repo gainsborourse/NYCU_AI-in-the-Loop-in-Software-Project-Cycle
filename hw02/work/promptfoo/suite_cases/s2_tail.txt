@@ -1,0 +1,13 @@
+def tail(content, count):
+    """Get the final `count` lines of a string.
+
+    Args:
+        content (str): Text whose lines are separated by newline characters.
+        count (int): Number of lines wanted; zero is allowed.
+
+    Returns:
+        list[str]: The final `count` lines, oldest first; [] if count == 0.
+    """
+    all_lines = content.split("\n")
+    result = all_lines[-count:]
+    return result
