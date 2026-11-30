@@ -14,11 +14,10 @@
 - Lab09: Measure and Improve a RAG Pipeline
 - Lab10: Build and Run a Prompt Test Suite
 - Lab11: Debug an AI-Generated Codebase
-- Lab12:
 - Lab13: A Minimum Viable Agent
 
 ## Homework
 
 - HW01: Technique Practice and Prompt Diagnosis
-- HW02:
+- HW02: Prompt System Design and Test Suite
 - HW03:
