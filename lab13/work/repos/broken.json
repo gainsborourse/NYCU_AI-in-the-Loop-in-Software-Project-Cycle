@@ -1,0 +1,11 @@
+{
+  "name": "team-board",
+  "files": {
+    "README.md": "# team-board\nA shared task board for a four-person student project team.\n",
+    "src/board.py": "\"\"\"Board model: columns To do / Doing / Done; each card has an owner.\"\"\"\n",
+    "src/server.py": "\"\"\"HTTP server for the board.\"\"\"\n"
+  },
+  "errors": {
+    "src/server.py": "TIMEOUT: the file service did not respond"
+  }
+}

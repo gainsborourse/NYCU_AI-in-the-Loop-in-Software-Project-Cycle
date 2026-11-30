@@ -1,0 +1,9 @@
+{
+  "name": "study-buddy",
+  "files": {
+    "README.md": "# study-buddy\nPairs students who want to study the same course at the same time.\n\nSetup instructions: see docs/setup.md\n",
+    "docs/setup.md": "# Setup\nInstall the requirements. Configuration details: see docs/config.md\n",
+    "docs/config.md": "# Configuration\nSet the course list in courses.txt. For the setup steps, see docs/setup.md\n",
+    "src/match.py": "\"\"\"Matches two students who picked the same course and an overlapping time slot.\"\"\"\ndef match(students):\n    ...\n"
+  }
+}

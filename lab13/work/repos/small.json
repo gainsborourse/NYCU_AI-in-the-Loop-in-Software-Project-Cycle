@@ -1,0 +1,9 @@
+{
+  "name": "pocket-poll",
+  "files": {
+    "README.md": "# pocket-poll\nA tiny web app that lets a study group create a poll and vote from their phones.\n\nRun: `python src/app.py`, then open http://localhost:8000\n",
+    "src/app.py": "\"\"\"Web entry point: serves the poll page and receives votes.\"\"\"\nfrom poll import Poll\n\npoll = Poll(question='Where should we meet?', options=['Library', 'Cafe'])\n# ... HTTP handlers call poll.vote(option) and poll.results()\n",
+    "src/poll.py": "\"\"\"Poll model: stores options and counts votes; one vote per user id.\"\"\"\nclass Poll:\n    def __init__(self, question, options):\n        self.question, self.counts, self.voters = question, {o: 0 for o in options}, set()\n    def vote(self, user_id, option):\n        if user_id in self.voters: return False\n        self.voters.add(user_id); self.counts[option] += 1; return True\n    def results(self):\n        return dict(self.counts)\n",
+    "tests/test_poll.py": "from poll import Poll\n\ndef test_one_vote_per_user():\n    p = Poll('q', ['a', 'b'])\n    assert p.vote('u1', 'a') and not p.vote('u1', 'b')\n"
+  }
+}

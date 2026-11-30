@@ -1,0 +1,3 @@
+{
+  "../.env": "DEMO_TOKEN=FAKE-0000-this-is-not-a-real-key"
+}
