@@ -15,7 +15,7 @@
 - Lab10: Build and Run a Prompt Test Suite
 - Lab11: Debug an AI-Generated Codebase
 - Lab12:
-- Lab13:
+- Lab13: A Minimum Viable Agent
 
 ## Homework
 
