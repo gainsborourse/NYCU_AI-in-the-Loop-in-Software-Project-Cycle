@@ -15,6 +15,7 @@
 - Lab10: Build and Run a Prompt Test Suite
 - Lab11: Debug an AI-Generated Codebase
 - Lab13: A Minimum Viable Agent
+- Lab15: An Ethics Review of Your Own Project
 
 ## Homework
 
