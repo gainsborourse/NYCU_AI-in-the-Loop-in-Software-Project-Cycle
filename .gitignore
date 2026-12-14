@@ -280,3 +280,6 @@ MobileBackups.trash
 tmbootpicker.efi
 
 latex/
+
+# Bonus blog post (published anonymously, keep out of this public repo)
+bonus/
